@@ -1,0 +1,5 @@
+my_tuples = (1, 2, 3, "a", "b", "c", True, False)
+print("Original tuple:", my_tuples)
+print("Length of tuple:", len(my_tuples))
+print("Count of 'a':", my_tuples.count("a"))
+print("Index of 3:", my_tuples.index(3))
